@@ -5,7 +5,7 @@ class ApiConfig {
 
   static const _configuredBaseUrl = String.fromEnvironment(
     'SESAJI_API_URL',
-    defaultValue: 'http://localhost:8080/api/v1',
+    defaultValue: 'https://api-sesaji.titiknol.site/api/v1',
   );
   static const androidApkUrl = String.fromEnvironment('SESAJI_ANDROID_APK_URL');
 
